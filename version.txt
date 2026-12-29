@@ -1,0 +1,5 @@
+versionCode=34
+versionName=5.1
+apkUrl=https://raw.githubusercontent.com/Mohammadamaan2003/jarvis/main/jarvis-v5.1.apk.b64
+parts=5
+notes=Direct update on. Wake/typing/WhatsApp same, Qwen same.
