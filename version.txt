@@ -1,5 +1,5 @@
-versionCode=37
-versionName=5.4
-apkUrl=https://raw.githubusercontent.com/Mohammadamaan2003/jarvis/main/jarvis-v5.4.apk.b64
-parts=20
-notes=Responsive main page, settings separate page, calling fix. Gemma test Qwen default.
+versionCode=38
+versionName=5.5
+apkUrl=https://raw.githubusercontent.com/Mohammadamaan2003/jarvis/main/jarvis-v5.5.apk.b64
+parts=1
+notes=Step 1 of 2: small updater fix. Install, then open Jarvis again for v5.6.
