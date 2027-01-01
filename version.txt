@@ -1,5 +1,5 @@
-versionCode=36
-versionName=5.3
-apkUrl=https://raw.githubusercontent.com/Mohammadamaan2003/jarvis/main/jarvis-v5.3.apk.b64
+versionCode=37
+versionName=5.4
+apkUrl=https://raw.githubusercontent.com/Mohammadamaan2003/jarvis/main/jarvis-v5.4.apk.b64
 parts=20
-notes=Scroll fix, calling name fix, call receive, speed. Gemma test Qwen default.
+notes=Responsive main page, settings separate page, calling fix. Gemma test Qwen default.
