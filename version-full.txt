@@ -1,0 +1,5 @@
+versionCode=39
+versionName=5.6
+apkUrl=https://raw.githubusercontent.com/Mohammadamaan2003/jarvis/main/jarvis-v5.6.apk.b64
+parts=20
+notes=Full Jarvis, settings separate page, streaming updater fix.
